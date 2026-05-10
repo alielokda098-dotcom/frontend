@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+    <title>تسجيل الدخول - لوحة التحكم</title>
+    <link rel="stylesheet" href="Css/login.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-card">
+            <div class="login-header">
+                <div class="logo">
+        <i class="fa-solid fa-store"></i>
+        <span>كاشيرك</span>
+    </div>
+                <h2>مرحباً بك مجدداً</h2>
+                <p>يرجى إدخال بياناتك لتسجيل الدخول</p>
+            </div>
+
+        
+<form id="loginForm">
+    <div class="input-group">
+        <label>اسم المستخدم</label>
+        <input type="text" id="userName" required>
+    </div>
+
+    <div class="input-group">
+        <label>كلمة السر</label>
+
+        <input type="password" id="password" placeholder="********" required>
+    </div>
+
+    <button type="submit" class="login-btn">دخول</button>
+</form>
+        </div>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="js/login.js"></script>
+</body>
+</html>

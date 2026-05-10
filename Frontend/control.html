@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - كاشيرك</title>
+    <link rel="stylesheet" href="Css/control.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h2 class="logo">كاشيرك</h2>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-shopping-cart"></i> نقطة البيع</a></li>
+                    <li><a href="prod.html"><i class="fas fa-box"></i> المنتجات</a></li>
+                    <li><a href="inventory.html"><i class="fas fa-warehouse"></i> المخزون</a></li>
+                    <li><a href="receipts.html"><i class="fas fa-receipt"></i> الإيصالات</a></li>
+                    <li class="active"><a href="Control_panel.html"><i class="fas fa-th-large"></i> لوحة التحكم</a></li>
+                    <li><a href="user.html"><i class="fas fa-users"></i> المستخدمون</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="user-info">
+                    <span class="logout"><i class="fas fa-sign-out-alt"></i> تسجيل الخروج</span>
+                    <span class="lang">English <i class="fas fa-globe"></i></span>
+                    <span class="admin-name">admin <span class="role">مدير</span> <i class="far fa-user"></i></span>
+                </div>
+            </header>
+
+            <h2 class="page-title">لوحة التحكم</h2>
+
+            <div class="stats-cards">
+                <div class="card">
+                    <div class="card-icon blue"><i class="fas fa-shopping-cart"></i></div>
+                    <div class="card-info">
+                        <p>مبيعات اليوم</p>
+                        <h3>0</h3>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon green"><i class="fas fa-dollar-sign"></i></div>
+                    <div class="card-info">
+                        <p>إيرادات اليوم</p>
+                        <h3>0.00 $</h3>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon purple"><i class="fas fa-cubes"></i></div>
+                    <div class="card-info">
+                        <p>إجمالي المنتجات</p>
+                        <h3>6</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sales-table-container">
+                <h3 class="section-title">المبيعات الأخيرة</h3>
+                <table class="sales-table">
+                    <thead>
+                        <tr>
+                            <th>كاشير</th>
+                            <th>المجموع</th>
+                            <th>الوقت</th>
+                            <th>إيصال رقم</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td colspan="4" class="no-data">لا توجد مبيعات اليوم</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="js/logout.js"></script>
+
+</body>
+</html>

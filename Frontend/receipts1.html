@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إدارة المنتجات - كاشيرك</title>
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../Css/receipts.css">
+</head>
+<body>
+
+    
+<header class="main-header">
+    <div class="logo">
+        <i class="fa-solid fa-store"></i>
+        <span>كاشيرك</span>
+    </div>
+
+    <div class="right-side">
+        <div class="header-item lang">
+            <i class="fa-solid fa-globe"></i>
+            <span>English</span>
+        </div>
+
+        <div class="header-item user-info">
+            <i class="fa-solid fa-circle-user"></i>
+            <span class="role">user (موظف)</span>
+        </div>
+
+           <a href="#" class="logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>تسجيل الخروج</span>
+        </a>
+    </div>
+</header>
+<div class="app-container">
+
+<aside class="sidebar">
+            <a href="employee.html" class="nav-item">نقطة البيع <span>🛒</span></a>
+            <a href="prod1.html" class="nav-item">المنتجات <span>📦</span></a>
+            <a href="inventory1.html" class="nav-item">المخزون <span>🏢</span></a>
+            <a href="receipts1.html" class="nav-item active">الإيصالات <span>📄</span></a>       
+</aside>
+
+
+        <main class="main-content">
+            <header class="top-nav">
+                <div class="search-bar">
+                
+                    <input type="text"  placeholder="بحث عن إيصال..." >
+                    <i class="fa fa-search"></i>
+                </div>
+                <button class="close-btn">إغلاق الأوردر</button>
+            </header>
+
+            <section class="report-section">
+                <div class="report-header">
+                    <div class="title-area">
+                        <h1>التقارير / الإيصالات</h1>
+                        <p>قائمة المعاملات مع تفاصيل الحالة، الدفع، ومعلومات العملاء.</p>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn-download pdf">📄 Download PDF</button>
+                        <button class="btn-download excel">excel Download xlsx 🟢</button>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>رقم الطلب</th>
+                                <th>التاريخ</th>
+                                <th>العميل</th>
+                                <th>اسم المنتج</th>
+                                <th>رقم الهاتف</th>
+                                <th>الكمية</th>
+                                <th>الإجمالي</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>#0001</td><td>01/10/2024</td><td>ابراهيم</td><td>جبنه</td><td>01012345678</td><td>1</td><td>$1.50</td></tr>
+                            <tr><td>#0002</td><td>01/10/2024</td><td>رحيم</td><td>ملتو</td><td>01087654321</td><td>1</td><td>$1.50</td></tr>
+                            <tr><td>#0003</td><td>01/10/2024</td><td>يوسف</td><td>اندومي</td><td>01012345678</td><td>1</td><td>$1.50</td></tr>
+                            <tr><td>#0004</td><td>01/10/2024</td><td>سالم</td><td>سواك</td><td>01087654321</td><td>1</td><td>$1.50</td></tr>
+                            <tr><td>#0005</td><td>01/10/2024</td><td>محمود</td><td>سجاير</td><td>01011111111</td><td>2</td><td>$3.00</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="pagination-area">
+                        <div class="pages">
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <span>...</span>
+                        <button class="page-btn">5</button>
+                        <button class="page-btn">»</button>
+                    </div>
+                    <span>صفحة 1 من 10</span>
+                
+                </div>
+            </section>
+        </main>
+    </div>
+        <script src="js/logout.js"></script>
+</body>
+</html>

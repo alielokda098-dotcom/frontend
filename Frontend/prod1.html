@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إدارة المنتجات - كاشيرك</title>
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+   <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../Css/prod.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="logo">
+        <i class="fa-solid fa-store"></i>
+        <span>كاشيرك</span>
+    </div>
+
+    <div class="right-side">
+        <div class="header-item lang">
+            <i class="fa-solid fa-globe"></i>
+            <span>English</span>
+        </div>
+
+        <div class="header-item user-info">
+            <i class="fa-solid fa-circle-user"></i>
+            <span class="role">user (موظف)</span>
+        </div>
+
+         <a href="#" class="logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>تسجيل الخروج</span>
+        </a>
+    </div>
+</header>
+    <div class="app-container">
+        <aside class="sidebar">
+            <a href="employee.html" class="nav-item">نقطة البيع <span>🛒</span></a>
+            <a href="prod1.html" class="nav-item active">المنتجات <span>📦</span></a>
+            <a href="inventory1.html" class="nav-item">المخزون <span>🏢</span></a>
+            <a href="receipts1.html" class="nav-item">الإيصالات <span>📄</span></a>
+        
+        </aside>
+
+        <main class="content">
+            <div class="top-bar">
+                <div class="actions">
+                    <button class="add-btn"><i class="fa-solid fa-plus"></i> إضافة منتج</button>
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="بحث...">
+                    </div>
+                <div class="select-wrapper">
+    <select class="filter-select">
+        <option>كل الفئات</option>
+        <option>ألبان</option>
+        <option>أجبان</option>
+    </select>
+    <i class="fa-solid fa-chevron-down select-icon"></i>
+</div>
+                </div>
+                <h2 class="page-title">المنتجات</h2>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>اسم المنتج</th>
+                            <th>الباركود</th>
+                            <th>الفئة</th>
+                            <th>السعر</th>
+                            <th>المخزون</th>
+                         
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>جبنة رومي</b></td>
+                            <td>1002</td>
+                            <td><span class="badge">جبنة</span></td>
+                            <td class="price">12.00 ج.م</td>
+                            <td>50</td>
+                       
+                        </tr>
+                        <tr>
+                            <td><b>جبنة بيضاء</b></td>
+                            <td>1002</td>
+                            <td><span class="badge">جبنة</span></td>
+                            <td class="price">12.00 ج.م</td>
+                            <td>50</td>
+                       
+                        </tr>
+                        <tr>
+                            <td><b>جبنة قريش</b></td>
+                            <td>1002</td>
+                            <td><span class="badge">جبنة</span></td>
+                            <td class="price">12.00 ج.م</td>
+                            <td>50</td>
+                    
+                        </tr>
+                        <tr>
+                            <td><b> شيبسي</b></td>
+                            <td>1002</td>
+                            <td><span class="badge">جبنة</span></td>
+                            <td class="price">12.00 ج.م</td>
+                            <td>50</td>
+                          
+                        </tr>
+                        </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="js/logout.js"></script>
+
+</body>
+</html>

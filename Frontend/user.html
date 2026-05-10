@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام مبيعات - كاشير</title>
+    <link rel="stylesheet" href="Css/user.css">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+    </head>
+<body>
+
+<header class="main-header">
+    <div class="logo">
+        <i class="fa-solid fa-store"></i>
+        <span>كاشيرك</span>
+    </div>
+
+    <div class="right-side">
+        <div class="header-item lang">
+            <i class="fa-solid fa-globe"></i>
+            <span>English</span>
+        </div>
+
+        <div class="header-item user-info">
+            <i class="fa-solid fa-circle-user"></i>
+            <span class="role">admin (مدير)</span>
+        </div>
+
+        <a href="#" class="logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>تسجيل الخروج</span>
+    
+        </a>
+    </div>
+</header>
+
+        <div class="main-layout">
+            <!-- القائمة الجانبية -->
+            <aside class="sidebar">
+                <a href="index.html" class="nav-item">نقطة البيع <span>🛒</span></a>
+                <a href="prod.html" class="nav-item">المنتجات <span>📦</span></a>
+                <a href="inventory.html" class="nav-item">المخزون <span>🏢</span></a>
+                <a href="receipts.html" class="nav-item">الإيصالات <span>📄</span></a>
+                <a href="Control_panel.html" class="nav-item">لوحة التحكم <span>📊</span></a>
+                <a href="users.html" class="nav-item active">المستخدمون <span>👥</span></a>
+            </aside>
+
+            <!-- المحتوى الرئيسي -->
+            <main class="content-area">
+                <div class="content-header">
+                    <h1 class="page-title">المستخدمون</h1>
+                    <button class="add-btn">
+                        <i class="fa-solid fa-plus"></i>
+                        إضافة مستخدم
+                    </button>
+                </div>
+
+                <div class="card table-card">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>اسم المستخدم</th>
+                                <th>الدور</th>
+                                <th style="text-align: center;">الإجراءات</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="user-name">admin</td>
+                                <td><span class="badge admin-badge">مدير</span></td>
+                                <td class="actions">
+                                    <button class="action-btn edit" title="تعديل"><i class="fa-solid fa-pen"></i></button>
+                                    <button class="action-btn delete" title="حذف"><i class="fa-solid fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="user-name">user</td>
+                                <td><span class="badge cashier-badge">كاشير</span></td>
+                                <td class="actions">
+                                    <button class="action-btn edit" title="تعديل"><i class="fa-solid fa-pen"></i></button>
+                                    <button class="action-btn delete" title="حذف"><i class="fa-solid fa-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </main>
+        </div>
+    </div>
+
+
+<!-- Modal -->
+<div id="userModal" class="modal">
+    <div class="modal-content">
+        <h3>إضافة مستخدم</h3>
+    <form id="userForm">
+    <input type="text" id="uName" placeholder="اسم المستخدم" required>
+    
+    <div class="select-wrapper">
+        <select id="uRole" required>
+            <option value="">اختر الدور</option>
+            <option value="مدير">مدير</option>
+            <option value="كاشير">كاشير</option>
+        </select>
+    </div>
+
+    <div class="modal-footer">
+        <button type="submit" class="save-btn">حفظ</button>
+        <button type="button" id="cancelUserBtn" class="close-btn">إلغاء</button>
+    </div>
+</form>
+    </div>
+</div>
+
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="js/user.js"></script>
+<script src="js/logout.js"></script>
+
+
+</body>
+</html>
