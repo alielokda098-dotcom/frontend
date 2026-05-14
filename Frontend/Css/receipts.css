@@ -341,3 +341,152 @@ tr:hover {
     font-size: 14px;
     pointer-events: none;
 }
+
+   
+        /* ستايل بسيط للزرار إذا لم يكن موجوداً في ملف الـ CSS الخاص بك */
+        .print-btn {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-family: 'Cairo', sans-serif;
+        }
+        .print-btn:hover {
+            background-color: #0056b3;
+        }
+
+        /*  */
+
+.invoice-overlay{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(5px);
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+}
+
+.invoice{
+    width: 350px;
+    background: #fff;
+    border-radius: 14px;
+    padding: 25px;
+    border: 2px dashed #333;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+
+    animation: popup .3s ease;
+}
+
+@keyframes popup{
+
+    from{
+        transform: scale(.7);
+        opacity: 0;
+    }
+
+    to{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.invoice-logo{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.invoice-logo h1{
+    font-size: 28px;
+}
+
+.invoice-logo p{
+    color: #777;
+}
+
+.line{
+    border-top: 1px dashed #999;
+    margin: 15px 0;
+}
+
+.info,
+.product,
+.total{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.total{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.footer{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.invoice-buttons{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.invoice-buttons button{
+    flex: 1;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.print-now{
+    background: #2563eb;
+    color: white;
+}
+
+.close-invoice{
+    background: #ef4444;
+    color: white;
+}
+@media print {
+    /* إخفاء كل شيء في الصفحة */
+    body * {
+        visibility: hidden;
+    }
+
+    /* إظهار الفاتورة فقط ومحتوياتها */
+    #invoice-overlay, 
+    #invoice-overlay .invoice, 
+    #invoice-overlay .invoice * {
+        visibility: visible;
+    }
+
+    /* ضبط مكان الفاتورة لتكون في أول الصفحة عند الطباعة */
+    #invoice-overlay {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: white; /* إزالة الخلفية الشفافة */
+        display: block !important;
+    }
+
+    .invoice {
+        box-shadow: none;
+        border: 2px dashed #000;
+        margin: 0 auto;
+    }
+
+    /* إخفاء أزرار الفاتورة أثناء الطباعة */
+    .invoice-buttons {
+        display: none !important;
+    }
+}

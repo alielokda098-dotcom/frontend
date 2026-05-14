@@ -64,13 +64,15 @@
                         <thead>
                             <tr>
                                 <th>اسم المستخدم</th>
+                                <th>البريد الإلكتروني</th>
                                 <th>الدور</th>
-                                <th style="text-align: center;">الإجراءات</th>
+                                <th >الإجراءات</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
                                 <td class="user-name">admin</td>
+                                <td class="user-email">admin@example.com</td>
                                 <td><span class="badge admin-badge">مدير</span></td>
                                 <td class="actions">
                                     <button class="action-btn edit" title="تعديل"><i class="fa-solid fa-pen"></i></button>
@@ -79,6 +81,7 @@
                             </tr>
                             <tr>
                                 <td class="user-name">user</td>
+                                <td class="user-email">user@example.com</td>
                                 <td><span class="badge cashier-badge">كاشير</span></td>
                                 <td class="actions">
                                     <button class="action-btn edit" title="تعديل"><i class="fa-solid fa-pen"></i></button>
@@ -99,7 +102,9 @@
         <h3>إضافة مستخدم</h3>
     <form id="userForm">
     <input type="text" id="uName" placeholder="اسم المستخدم" required>
-    
+    <input type="email" id="uEmail" placeholder="البريد الإلكتروني" required>
+    <input type="password" id="uPassword" placeholder="كلمة المرور" required>
+
     <div class="select-wrapper">
         <select id="uRole" required>
             <option value="">اختر الدور</option>
